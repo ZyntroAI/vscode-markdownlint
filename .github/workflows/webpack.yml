@@ -2,9 +2,9 @@ name: NodeJS with Webpack
 
 on:
   push:
-    branches: [ "main", "dev" ]
+    branches: [ "main", "dev", "root"]
   pull_request:
-    branches: [ "main", "dev" ]
+    branches: [ "main", "dev", "root"]
 
 jobs:
   build:
